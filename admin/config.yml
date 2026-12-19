@@ -1,0 +1,32 @@
+
+backend:
+  name: turbo-github
+  turbo_site_id: 2aa23afa-8411-42b6-959a-23dcacc9c7a8
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "content"
+    label: "Conținut site"
+    files:
+      - name: "homepage"
+        label: "Pagina principală"
+        file: "content/homepage.yml"
+        fields:
+          - label: "Titlu principal"
+            name: "hero_title"
+            widget: "string"
+
+          - label: "Descriere principală"
+            name: "hero_description"
+            widget: "text"
+
+          - label: "Titlu conectivitate"
+            name: "connectivity_title"
+            widget: "string"
+
+          - label: "Descriere conectivitate"
+            name: "connectivity_description"
+            widget: "text"
