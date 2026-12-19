@@ -2,7 +2,7 @@
 backend:
   name: turbo-github
   turbo_site_id: 2aa23afa-8411-42b6-959a-23dcacc9c7a8
-  branch: main
+
 
 media_folder: "images/uploads"
 public_folder: "/images/uploads"
